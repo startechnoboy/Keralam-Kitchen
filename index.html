@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keralam Kitchen | South Indian, Kerala Meals &amp; Chinese</title>
+  <meta name="description" content="Keralam Kitchen serves dosa varieties, idli, vada, rice, Kerala meals, Chinese favourites, and beverages. Open 10 AM to 11 PM. Call Rahul Nair." />
+  <meta name="theme-color" content="#0B3D2E" />
+  <link rel="icon" href="images/logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              950: "#061610",
+              900: "#0B3D2E",
+              800: "#124A38",
+              700: "#1B5C45",
+              100: "#E7F3EC"
+            },
+            gold: {
+              500: "#C6A15B",
+              300: "#E4D0A0",
+              100: "#F6EEDC"
+            },
+            cream: "#F7F3EA",
+            sand: "#EFE6D6",
+            ink: "#1A1612",
+            mute: "#5E564C"
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', "Georgia", "serif"],
+            sans: ["Outfit", "system-ui", "sans-serif"]
+          },
+          boxShadow: {
+            card: "0 18px 40px -24px rgba(11, 61, 46, 0.45)"
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    section[id] { scroll-margin-top: 5.5rem; }
+    body { font-family: Outfit, system-ui, sans-serif; }
+    .hero-shade {
+      background:
+        linear-gradient(180deg, rgba(6, 22, 16, 0.72) 0%, rgba(6, 22, 16, 0.45) 38%, rgba(6, 22, 16, 0.78) 100%);
+    }
+    .gold-rule {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #C6A15B, transparent);
+    }
+    .menu-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.7rem 0;
+      border-bottom: 1px solid rgba(198, 161, 91, 0.22);
+    }
+    .menu-item:last-child { border-bottom: 0; }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #C6A15B;
+      flex-shrink: 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero-video { display: none; }
+    }
+  </style>
+</head>
+<body class="bg-cream text-ink antialiased">
+  <a href="#menu" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-gold-300 focus:px-4 focus:py-2">Skip to menu</a>
+
+  <!-- <div class="bg-forest-950 text-gold-100 text-sm">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-1 px-5 py-2 sm:flex-row sm:px-8">
+      <p class="tracking-wide">Open daily · 10:00 AM – 11:00 PM</p>
+      <p class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+        <a class="hover:text-gold-300" href="tel:+919376251120">93762 51120</a>
+        <span class="hidden text-gold-500 sm:inline" aria-hidden="true">|</span>
+        <a class="hover:text-gold-300" href="tel:+917014999577">70149 99577</a>
+      </p>
+    </div>
+  </div> -->
+
+  <header id="site-header" class="sticky top-0 z-50 bg-forest-950">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3 sm:px-8">
+      <a href="#top" class="flex items-center gap-3">
+        <img src="images/logo.jpeg" alt="Keralam Kitchen logo" class="h-14 w-14 rounded-full object-cover ring-2 ring-gold-500 sm:h-16 sm:w-16" />
+        <span class="leading-tight">
+          <span class="block font-display text-2xl font-semibold tracking-wide text-cream sm:text-3xl">Keralam</span>
+          <span class="block text-[11px] uppercase tracking-[0.28em] text-gold-300">Kitchen</span>
+        </span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm font-medium text-cream/90 md:flex" aria-label="Primary">
+        <a class="hover:text-gold-300" href="#menu">Menu</a>
+        <a class="hover:text-gold-300" href="#beverages">Beverages</a>
+        <a class="hover:text-gold-300" href="#visit">Hours</a>
+        <a class="hover:text-gold-300" href="#contact">Contact</a>
+        <a href="tel:+919376251120" class="rounded-full bg-gold-500 px-4 py-2 text-forest-950 hover:bg-gold-300">Call now</a>
+      </nav>
+      <button id="menu-toggle" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-500/50 text-cream md:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg id="icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden border-t border-white/10 bg-forest-950 md:hidden">
+      <nav class="flex flex-col gap-1 px-5 pb-5 text-cream" aria-label="Mobile">
+        <a class="rounded-lg px-3 py-3 hover:bg-white/5" href="#menu">Menu</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-white/5" href="#beverages">Beverages</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-white/5" href="#visit">Hours</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-white/5" href="#contact">Contact</a>
+        <a href="tel:+919376251120" class="mt-2 rounded-full bg-gold-500 px-4 py-3 text-center font-medium text-forest-950">Call 93762 51120</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="relative flex min-h-[88svh] items-end overflow-hidden bg-forest-950 text-cream">
+      <video class="hero-video absolute inset-0 h-full w-full object-cover" autoplay muted loop playsinline poster="images/logo.jpeg">
+        <source src="images/video.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-shade absolute inset-0"></div>
+      <div class="relative z-10 mx-auto w-full max-w-6xl px-5 pb-16 pt-28 sm:px-8 sm:pb-20 lg:pb-24">
+        <p class="mb-4 text-xs uppercase tracking-[0.35em] text-gold-300">South Indian · Kerala · Chinese</p>
+        <h1 class="max-w-3xl font-display text-5xl font-semibold leading-[0.95] sm:text-6xl lg:text-7xl">Keralam Kitchen</h1>
+        <p class="mt-5 max-w-xl text-base font-light leading-relaxed text-cream/90 sm:text-lg">Dosa, idli, vada, Kerala meals, and Chinese favourites — served from morning through late evening.</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="#menu" class="inline-flex items-center justify-center rounded-full bg-gold-500 px-6 py-3 text-sm font-medium text-forest-950 hover:bg-gold-300">View the menu</a>
+          <a href="tel:+919376251120" class="inline-flex items-center justify-center rounded-full border border-cream/40 px-6 py-3 text-sm font-medium text-cream hover:border-gold-300 hover:text-gold-300">Call Now</a>
+        </div>
+        <dl class="mt-10 grid max-w-lg grid-cols-2 gap-6 border-t border-white/15 pt-6 text-sm">
+          <div>
+            <dt class="text-gold-300">Opening</dt>
+            <dd class="mt-1 font-display text-2xl">10:00 AM</dd>
+          </div>
+          <div>
+            <dt class="text-gold-300">Closing</dt>
+            <dd class="mt-1 font-display text-2xl">11:00 PM</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="border-b border-gold-500/20 bg-sand">
+      <div class="mx-auto grid max-w-6xl gap-px bg-gold-500/20 sm:grid-cols-3">
+        <article class="bg-sand px-6 py-8 sm:px-8">
+          <p class="text-xs uppercase tracking-[0.22em] text-forest-700">South Indian</p>
+          <h2 class="mt-2 font-display text-3xl text-forest-900">Dosa &amp; more</h2>
+          <p class="mt-2 text-sm leading-relaxed text-mute">Plain and masala dosa, rava dosa, uttappam, benne and fusion dosa, with idli, vada, and rice.</p>
+        </article>
+        <article class="bg-sand px-6 py-8 sm:px-8">
+          <p class="text-xs uppercase tracking-[0.22em] text-forest-700">Kerala</p>
+          <h2 class="mt-2 font-display text-3xl text-forest-900">Meals (Thali)</h2>
+          <p class="mt-2 text-sm leading-relaxed text-mute">A full Kerala meal, served the traditional way — the heart of the kitchen.</p>
+        </article>
+        <article class="bg-sand px-6 py-8 sm:px-8">
+          <p class="text-xs uppercase tracking-[0.22em] text-forest-700">Chinese</p>
+          <h2 class="mt-2 font-display text-3xl text-forest-900">Soups to noodles</h2>
+          <p class="mt-2 text-sm leading-relaxed text-mute">Soups, starters, Chinese classics, and noodles and rice.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="menu" class="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24">
+      <div class="max-w-2xl">
+        <p class="text-xs uppercase tracking-[0.28em] text-forest-700">The menu</p>
+        <h2 class="mt-2 font-display text-4xl text-forest-900 sm:text-5xl">What we serve</h2>
+        <div class="gold-rule mt-5 w-24"></div>
+      </div>
+
+      <div class="mt-10 grid gap-6 lg:grid-cols-2">
+        <article class="rounded-3xl bg-white p-6 shadow-card sm:p-8">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <p class="text-xs uppercase tracking-[0.22em] text-gold-500">South Indian</p>
+              <h3 class="mt-1 font-display text-3xl text-forest-900">Dosa varieties</h3>
+            </div>
+            <img src="images/logo.jpeg" alt="" class="h-16 w-16 rounded-full object-cover ring-1 ring-gold-300" />
+          </div>
+          <ul class="mt-5">
+            <li class="menu-item"><span class="dot"></span><span>Plain Dosa</span></li>
+            <li class="menu-item"><span class="dot"></span><span>Masala Dosa</span></li>
+            <li class="menu-item"><span class="dot"></span><span>Rava Plain Dosa</span></li>
+            <li class="menu-item"><span class="dot"></span><span>Rava Masala Dosa</span></li>
+            <li class="menu-item"><span class="dot"></span><span>Uttappam</span></li>
+            <li class="menu-item"><span class="dot"></span><span>Benne Dosa varieties</span></li>
+            <li class="menu-item"><span class="dot"></span><span>Fusion Dosa</span></li>
+          </ul>
+        </article>
+
+        <div class="grid gap-6">
+          <article class="rounded-3xl bg-forest-900 p-6 text-cream shadow-card sm:p-8">
+            <p class="text-xs uppercase tracking-[0.22em] text-gold-300">South Indian</p>
+            <h3 class="mt-1 font-display text-3xl">Also on the tawa &amp; steamer</h3>
+            <ul class="mt-5">
+              <li class="menu-item border-white/10"><span class="dot"></span><span>Idli</span></li>
+              <li class="menu-item border-white/10"><span class="dot"></span><span>Vada</span></li>
+              <li class="menu-item border-white/10"><span class="dot"></span><span>Rice varieties</span></li>
+            </ul>
+          </article>
+
+          <article class="rounded-3xl border border-gold-500/40 bg-gold-100 p-6 sm:p-8">
+            <p class="text-xs uppercase tracking-[0.22em] text-forest-800">House special</p>
+            <h3 class="mt-1 font-display text-4xl text-forest-900">Kerala Meals (Thali)</h3>
+            <p class="mt-3 max-w-md text-sm leading-relaxed text-mute">A complete Kerala meal — the signature plate at Keralam Kitchen.</p>
+          </article>
+        </div>
+      </div>
+
+      <article class="mt-6 rounded-3xl bg-white p-6 shadow-card sm:p-8">
+        <p class="text-xs uppercase tracking-[0.22em] text-gold-500">Chinese</p>
+        <h3 class="mt-1 font-display text-3xl text-forest-900">Chinese items</h3>
+        <ol class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <li class="rounded-2xl bg-cream px-5 py-5">
+            <span class="font-display text-3xl text-gold-500">01</span>
+            <p class="mt-2 text-lg font-medium">Soups</p>
+          </li>
+          <li class="rounded-2xl bg-cream px-5 py-5">
+            <span class="font-display text-3xl text-gold-500">02</span>
+            <p class="mt-2 text-lg font-medium">Starters</p>
+          </li>
+          <li class="rounded-2xl bg-cream px-5 py-5">
+            <span class="font-display text-3xl text-gold-500">03</span>
+            <p class="mt-2 text-lg font-medium">Chinese classics</p>
+          </li>
+          <li class="rounded-2xl bg-cream px-5 py-5">
+            <span class="font-display text-3xl text-gold-500">04</span>
+            <p class="mt-2 text-lg font-medium">Noodles and rice</p>
+          </li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="beverages" class="bg-forest-900 text-cream">
+      <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div>
+            <p class="text-xs uppercase tracking-[0.28em] text-gold-300">To drink</p>
+            <h2 class="mt-2 font-display text-4xl sm:text-5xl">Beverages</h2>
+          </div>
+          <p class="max-w-sm text-sm leading-relaxed text-cream/75">Hot cups, cool glasses, and a glass of Kerala buttermilk to go with the meal.</p>
+        </div>
+        <ul class="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+          <li class="rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center">Tea</li>
+          <li class="rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center">Filter coffee</li>
+          <li class="rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center">Instant coffee</li>
+          <li class="rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center">Lime water</li>
+          <li class="rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center">Cold coffee</li>
+          <li class="rounded-2xl border border-white/10 bg-white/5 px-4 py-5 text-center">Lassi</li>
+          <li class="col-span-2 rounded-2xl border border-gold-500/40 bg-gold-500/10 px-4 py-5 text-center sm:col-span-1 lg:col-span-2">Kerala buttermilk</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="visit" class="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24">
+      <div class="grid items-center gap-8 lg:grid-cols-2">
+        <div class="overflow-hidden rounded-3xl bg-forest-950">
+          <video class="aspect-video w-full object-cover" autoplay muted loop playsinline controls>
+            <source src="images/video.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-[0.28em] text-forest-700">Visit</p>
+          <h2 class="mt-2 font-display text-4xl text-forest-900 sm:text-5xl">Every day, 10 to 11</h2>
+          <p class="mt-4 max-w-md text-mute">Walk in any day between opening and last order. For a table or a quick question, call Rahul Nair.</p>
+          <div class="mt-8 grid grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-white p-5 shadow-card">
+              <p class="text-xs uppercase tracking-[0.18em] text-mute">Opens</p>
+              <p class="mt-2 font-display text-3xl text-forest-900">10 AM</p>
+            </div>
+            <div class="rounded-2xl bg-white p-5 shadow-card">
+              <p class="text-xs uppercase tracking-[0.18em] text-mute">Closes</p>
+              <p class="mt-2 font-display text-3xl text-forest-900">11 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="bg-sand">
+      <div class="mx-auto grid max-w-6xl gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+        <div>
+          <p class="text-xs uppercase tracking-[0.28em] text-forest-700">Contact</p>
+          <h2 class="mt-2 font-display text-4xl text-forest-900 sm:text-5xl">Rahul Nair</h2>
+          <p class="mt-4 max-w-md text-mute">Call either number to reach the kitchen. Both lines are listed so you can get through quickly.</p>
+        </div>
+        <div class="grid gap-3">
+          <a href="tel:+919376251120" class="flex items-center justify-between rounded-2xl bg-forest-900 px-5 py-5 text-cream hover:bg-forest-800">
+            <span>
+              <span class="block text-xs uppercase tracking-[0.18em] text-gold-300">Phone</span>
+              <span class="mt-1 block font-display text-3xl">93762 51120</span>
+            </span>
+            <span class="text-sm text-gold-300">Call</span>
+          </a>
+          <a href="tel:+917014999577" class="flex items-center justify-between rounded-2xl bg-white px-5 py-5 shadow-card hover:bg-gold-100">
+            <span>
+              <span class="block text-xs uppercase tracking-[0.18em] text-mute">Phone</span>
+              <span class="mt-1 block font-display text-3xl text-forest-900">70149 99577</span>
+            </span>
+            <span class="text-sm text-forest-700">Call</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-forest-950 text-cream">
+    <div class="mx-auto flex max-w-6xl flex-col items-center gap-6 px-5 py-10 text-center sm:px-8 md:flex-row md:justify-between md:text-left">
+      <div class="flex items-center gap-3">
+        <img src="images/logo.jpeg" alt="" class="h-12 w-12 rounded-full object-cover ring-1 ring-gold-500" />
+        <div>
+          <p class="font-display text-2xl">Keralam Kitchen</p>
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-300">10 AM – 11 PM</p>
+        </div>
+      </div>
+      <p class="text-sm text-cream/70">Rahul Nair · <a class="hover:text-gold-300" href="tel:+919376251120">93762 51120</a> · <a class="hover:text-gold-300" href="tel:+917014999577">70149 99577</a></p>
+    </div>
+  </footer>
+
+  <a href="tel:+919376251120" class="fixed bottom-4 right-4 z-40 rounded-full bg-gold-500 px-5 py-3 text-sm font-medium text-forest-950 shadow-lg hover:bg-gold-300 md:hidden">Call</a>
+
+  <script>
+    const toggle = document.getElementById("menu-toggle");
+    const mobile = document.getElementById("mobile-menu");
+    const iconOpen = document.getElementById("icon-open");
+    const iconClose = document.getElementById("icon-close");
+
+    function setMenu(open) {
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      iconOpen.classList.toggle("hidden", open);
+      iconClose.classList.toggle("hidden", !open);
+      mobile.classList.toggle("hidden", !open);
+    }
+
+    toggle.addEventListener("click", () => {
+      setMenu(toggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    mobile.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => setMenu(false));
+    });
+  </script>
+</body>
+</html>
