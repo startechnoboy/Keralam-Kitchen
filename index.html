@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Keralam Kitchen | South Indian, Kerala Meals &amp; Chinese</title>
   <meta name="description" content="Keralam Kitchen serves dosa varieties, idli, vada, rice, Kerala meals, Chinese favourites, and beverages. Open 10 AM to 11 PM. Call Rahul Nair." />
-  <meta name="theme-color" content="#0B3D2E" />
+  <meta name="theme-color" content="#11402F" />
   <link rel="icon" href="images/logo.jpeg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,21 +17,21 @@
         extend: {
           colors: {
             forest: {
-              950: "#061610",
-              900: "#0B3D2E",
-              800: "#124A38",
-              700: "#1B5C45",
-              100: "#E7F3EC"
+              950: "#07140F",
+              900: "#11402F",
+              800: "#185438",
+              700: "#1E6844",
+              100: "#E5F2EA"
             },
             gold: {
-              500: "#C6A15B",
-              300: "#E4D0A0",
-              100: "#F6EEDC"
+              500: "#C9A24D",
+              300: "#E6D3A4",
+              100: "#F8F1DE"
             },
-            cream: "#F7F3EA",
-            sand: "#EFE6D6",
-            ink: "#1A1612",
-            mute: "#5E564C"
+            cream: "#F7F2E7",
+            sand: "#F0E6D2",
+            ink: "#1C1712",
+            mute: "#5C5348"
           },
           fontFamily: {
             display: ['"Cormorant Garamond"', "Georgia", "serif"],
@@ -45,39 +45,125 @@
     };
   </script>
   <style>
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
     section[id] { scroll-margin-top: 5.5rem; }
     body { font-family: Outfit, system-ui, sans-serif; }
-    .hero-shade {
+    .hero-sky {
       background:
-        linear-gradient(180deg, rgba(6, 22, 16, 0.72) 0%, rgba(6, 22, 16, 0.45) 38%, rgba(6, 22, 16, 0.78) 100%);
+        radial-gradient(circle at 76% 24%, rgba(248, 220, 150, 0.95) 0 64px, rgba(248, 220, 150, 0.28) 110px, transparent 210px),
+        linear-gradient(180deg, #F6E2B8 0%, #E7A15A 18%, #C4623E 34%, #1E6844 58%, #0C3326 100%);
+    }
+    .hero-shade {
+      background: linear-gradient(100deg, rgba(7, 20, 15, 0.9) 0%, rgba(7, 20, 15, 0.72) 36%, rgba(7, 20, 15, 0.22) 68%, rgba(7, 20, 15, 0.08) 100%);
+    }
+    .hero-water {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 32%;
+      background:
+        linear-gradient(180deg, rgba(12, 51, 38, 0) 0%, rgba(8, 40, 30, 0.28) 22%, #08281E 100%);
+    }
+    @media (max-width: 767px) {
+      .hero-shade {
+        background: linear-gradient(180deg, rgba(7, 20, 15, 0.2) 0%, rgba(7, 20, 15, 0.15) 34%, rgba(7, 20, 15, 0.78) 64%, rgba(7, 20, 15, 0.94) 100%);
+      }
+      .hero-water { height: 26%; }
     }
     .gold-rule {
       height: 1px;
-      background: linear-gradient(90deg, transparent, #C6A15B, transparent);
+      background: linear-gradient(90deg, transparent, #C9A24D, transparent);
     }
     .menu-item {
       display: flex;
       align-items: center;
       gap: 0.75rem;
       padding: 0.7rem 0;
-      border-bottom: 1px solid rgba(198, 161, 91, 0.22);
+      border-bottom: 1px solid rgba(201, 162, 77, 0.28);
     }
     .menu-item:last-child { border-bottom: 0; }
     .dot {
       width: 7px;
       height: 7px;
       border-radius: 999px;
-      background: #C6A15B;
+      background: #C9A24D;
       flex-shrink: 0;
+    }
+    .kasavu {
+      height: 7px;
+      background-color: #11402F;
+      background-image: repeating-linear-gradient(
+        90deg,
+        #11402F 0 12px,
+        #C9A24D 12px 16px,
+        #F7F2E7 16px 18px,
+        #C9A24D 18px 22px,
+        #11402F 22px 36px
+      );
+    }
+    .kerala-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-color: #F7F2E7;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='560' viewBox='0 0 560 560'%3E%3Cg fill='%2311402F' fill-opacity='0.055'%3E%3Cpath d='M78 470c36-96 108-188 214-268-8 92-46 184-96 268-46 10-90 10-118 0z'/%3E%3Cpath d='M86 452c62-78 132-150 206-206' fill='none' stroke='%2311402F' stroke-opacity='0.07' stroke-width='2'/%3E%3C/g%3E%3Cg fill='%2311402F' fill-opacity='0.05' transform='translate(330 40)'%3E%3Cpath d='M48 150c2-48 6-86 2-118' stroke='%2311402F' stroke-opacity='0.06' stroke-width='6' fill='none'/%3E%3Cpath d='M50 48C18 36-8 52-22 74c22-4 46 2 72 10z'/%3E%3Cpath d='M52 46c32-16 62-6 78 16-24 0-50-4-78-12z'/%3E%3Cpath d='M48 44C36 8 52-16 74-28c-2 26-8 48-10 68z'/%3E%3Cpath d='M54 46c14-32 40-46 62-42-18 18-34 36-40 54z'/%3E%3C/g%3E%3Cg fill='%23C9A24D'%3E%3Ccircle cx='250' cy='120' r='2.4' opacity='.45'/%3E%3Ccircle cx='270' cy='120' r='2.4' opacity='.45'/%3E%3Ccircle cx='260' cy='104' r='2.4' opacity='.45'/%3E%3Ccircle cx='260' cy='136' r='2.4' opacity='.45'/%3E%3Ccircle cx='286' cy='120' r='1.5' opacity='.4'/%3E%3Ccircle cx='234' cy='120' r='1.5' opacity='.4'/%3E%3Ccircle cx='260' cy='88' r='1.5' opacity='.4'/%3E%3Ccircle cx='260' cy='152' r='1.5' opacity='.4'/%3E%3Ccircle cx='278' cy='102' r='1.3' opacity='.35'/%3E%3Ccircle cx='242' cy='102' r='1.3' opacity='.35'/%3E%3Ccircle cx='278' cy='138' r='1.3' opacity='.35'/%3E%3Ccircle cx='242' cy='138' r='1.3' opacity='.35'/%3E%3C/g%3E%3Cpath d='M0 500c70 24 120-16 190 6s120 18 190-10 120 4 180 18v46H0z' fill='%2311402F' fill-opacity='0.035'/%3E%3C/svg%3E");
+      background-size: 560px 560px;
+    }
+    .leaf-wash {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='560' height='560' viewBox='0 0 560 560'%3E%3Cg fill='%2311402F' fill-opacity='0.05'%3E%3Cpath d='M78 470c36-96 108-188 214-268-8 92-46 184-96 268-46 10-90 10-118 0z'/%3E%3C/g%3E%3Cpath d='M20 300c80 28 140-18 220 8s140 16 220-12 80-6 100 8' fill='none' stroke='%23C9A24D' stroke-opacity='0.28' stroke-width='1.4'/%3E%3Cg fill='%2311402F' fill-opacity='0.055' transform='translate(360 340)'%3E%3Cpath d='M8 36c28 14 86 14 122 0l-8 10C92 58 36 58 16 46z'/%3E%3Cpath d='M34 36V18h74v18'/%3E%3Cpath d='M40 18L71 2l34 16z'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 560px 560px;
+    }
+    .night-wash {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640' viewBox='0 0 640 640'%3E%3Cg fill='%23E6D3A4' fill-opacity='0.045'%3E%3Cpath d='M40 560c40-120 130-230 250-330-10 110-50 220-110 330-54 12-108 12-140 0z'/%3E%3C/g%3E%3Cg fill='%23E6D3A4' fill-opacity='0.05' transform='translate(430 60) scale(1.15)'%3E%3Cpath d='M48 160c2-52 6-92 2-126' stroke='%23E6D3A4' stroke-opacity='0.05' stroke-width='6' fill='none'/%3E%3Cpath d='M50 52C16 38-12 56-28 80c24-4 50 2 78 12z'/%3E%3Cpath d='M52 50c36-18 68-6 86 18-26 0-54-4-86-14z'/%3E%3Cpath d='M48 48C34 8 52-18 76-32c-2 28-8 52-10 74z'/%3E%3Cpath d='M54 50c16-36 44-50 68-46-20 20-38 40-44 58z'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 640px 640px;
+    }
+    .motif {
+      position: absolute;
+      pointer-events: none;
+      color: #11402F;
+      opacity: 0.09;
+      z-index: 0;
+    }
+    .motif-light {
+      color: #F8F1DE;
+      opacity: 0.1;
+    }
+    .kolam {
+      height: 22px;
+      background-image: radial-gradient(circle, #C9A24D 1.35px, transparent 1.55px);
+      background-size: 16px 12px;
+      background-repeat: repeat-x;
+      background-position: center;
+    }
+    .map-frame {
+      position: relative;
+      width: 100%;
+      height: 280px;
+      background: #11402F;
+    }
+    .map-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    @media (min-width: 640px) {
+      .map-frame { height: 360px; }
+    }
+    @media (min-width: 1024px) {
+      .map-frame { height: 100%; min-height: 480px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .hero-video { display: none; }
     }
   </style>
 </head>
 <body class="bg-cream text-ink antialiased">
+  <div class="kerala-bg" aria-hidden="true"></div>
   <a href="#menu" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-gold-300 focus:px-4 focus:py-2">Skip to menu</a>
 
   <!-- <div class="bg-forest-950 text-gold-100 text-sm">
@@ -100,34 +186,82 @@
           <span class="block text-[11px] uppercase tracking-[0.28em] text-gold-300">Kitchen</span>
         </span>
       </a>
-      <nav class="hidden items-center gap-8 text-sm font-medium text-cream/90 md:flex" aria-label="Primary">
+      <nav class="hidden items-center gap-6 text-sm font-medium text-cream/90 xl:gap-8 lg:flex" aria-label="Primary">
         <a class="hover:text-gold-300" href="#menu">Menu</a>
         <a class="hover:text-gold-300" href="#beverages">Beverages</a>
         <a class="hover:text-gold-300" href="#visit">Hours</a>
+        <a class="hover:text-gold-300" href="#map">Map</a>
         <a class="hover:text-gold-300" href="#contact">Contact</a>
         <a href="tel:+919376251120" class="rounded-full bg-gold-500 px-4 py-2 text-forest-950 hover:bg-gold-300">Call now</a>
       </nav>
-      <button id="menu-toggle" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-500/50 text-cream md:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <button id="menu-toggle" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-gold-500/50 text-cream lg:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
         <svg id="icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         <svg id="icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
-    <div id="mobile-menu" class="hidden border-t border-white/10 bg-forest-950 md:hidden">
+    <div id="mobile-menu" class="hidden border-t border-white/10 bg-forest-950 lg:hidden">
       <nav class="flex flex-col gap-1 px-5 pb-5 text-cream" aria-label="Mobile">
         <a class="rounded-lg px-3 py-3 hover:bg-white/5" href="#menu">Menu</a>
         <a class="rounded-lg px-3 py-3 hover:bg-white/5" href="#beverages">Beverages</a>
         <a class="rounded-lg px-3 py-3 hover:bg-white/5" href="#visit">Hours</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-white/5" href="#map">Map</a>
         <a class="rounded-lg px-3 py-3 hover:bg-white/5" href="#contact">Contact</a>
         <a href="tel:+919376251120" class="mt-2 rounded-full bg-gold-500 px-4 py-3 text-center font-medium text-forest-950">Call 93762 51120</a>
       </nav>
     </div>
+    <div class="kasavu" aria-hidden="true"></div>
   </header>
 
-  <main id="top">
+  <main id="top" class="relative z-[1]">
     <section class="relative flex min-h-[88svh] items-end overflow-hidden bg-forest-950 text-cream">
-      <video class="hero-video absolute inset-0 h-full w-full object-cover" autoplay muted loop playsinline poster="images/logo.jpeg">
-        <source src="images/video.mp4" type="video/mp4" />
-      </video>
+      <div class="hero-sky absolute inset-0" aria-hidden="true">
+        <svg class="absolute right-[18%] top-[14%] h-8 w-24 text-forest-950/50 sm:right-[22%] sm:top-[16%]" viewBox="0 0 120 30" fill="currentColor">
+          <path d="M4 18c8-8 14-8 18 0 6-10 14-10 18 0 8-9 16-8 18 2 7-8 16-6 16 4H8c-2-6 0-8-4-6z"/>
+          <path d="M70 16c6-6 12-6 16 0 5-7 12-6 14 2H72c-1-3 0-4-2-2z"/>
+        </svg>
+        <svg class="absolute bottom-0 left-[-4%] h-[78%] w-[42%] max-w-[280px] sm:left-0 sm:h-[86%] sm:max-w-none sm:w-[30%]" viewBox="0 0 260 640" fill="none">
+          <path d="M148 628C138 500 122 380 156 248" stroke="#5C3A22" stroke-width="22" stroke-linecap="round"/>
+          <path d="M146 620C158 500 174 400 160 268" stroke="#8A5A32" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+          <path d="M158 250C86 176 16 186-14 112C68 142 118 176 160 246Z" fill="#11402F"/>
+          <path d="M156 242C84 140 30 72 2 10C86 64 128 138 160 236Z" fill="#185438"/>
+          <path d="M160 240C150 128 176 40 220 0C196 86 184 156 164 234Z" fill="#1E6844"/>
+          <path d="M162 246C230 164 304 142 348 78C262 124 208 176 164 242Z" fill="#0C3326"/>
+          <path d="M160 252C236 214 318 232 372 188C276 212 214 222 162 248Z" fill="#185438"/>
+          <path d="M158 248C96 228 28 258-8 246C58 250 108 240 160 250Z" fill="#11402F"/>
+          <circle cx="148" cy="262" r="11" fill="#6B4226"/>
+          <circle cx="168" cy="272" r="9" fill="#8A5A32"/>
+          <circle cx="140" cy="280" r="8" fill="#5C3A22"/>
+        </svg>
+        <svg class="absolute bottom-0 right-[-6%] h-[58%] w-[38%] max-w-[240px] sm:right-0 sm:h-[70%] sm:max-w-none sm:w-[24%]" viewBox="0 0 260 640" fill="none">
+          <path d="M120 628C132 500 150 390 124 250" stroke="#5C3A22" stroke-width="20" stroke-linecap="round"/>
+          <path d="M128 246C60 176 8 196-8 128C62 150 100 180 130 242Z" fill="#0C3326"/>
+          <path d="M126 240C70 150 36 78 18 18C92 70 116 146 130 234Z" fill="#11402F"/>
+          <path d="M130 238C148 130 188 48 236 12C196 90 170 160 134 234Z" fill="#185438"/>
+          <path d="M128 248C196 176 260 168 292 112C214 150 168 184 132 244Z" fill="#1E6844"/>
+          <circle cx="122" cy="258" r="10" fill="#6B4226"/>
+          <circle cx="140" cy="266" r="8" fill="#8A5A32"/>
+        </svg>
+        <svg class="absolute bottom-[9%] right-[4%] h-28 w-52 sm:bottom-[12%] sm:right-[14%] sm:h-40 sm:w-80 lg:right-[18%] lg:h-48 lg:w-96" viewBox="0 0 420 200" fill="none">
+          <path d="M36 118c46 34 112 52 174 52s132-18 174-52l-16 18c-40 26-98 42-158 42S78 162 50 136z" fill="#3A2414"/>
+          <path d="M52 120c52 26 104 40 158 40s108-14 158-40" stroke="#C9A24D" stroke-width="3"/>
+          <path d="M132 118V78h156v40" fill="#6B4226"/>
+          <path d="M116 82l94-46 94 46z" fill="#C9A24D"/>
+          <path d="M132 82l78-36 78 36" fill="#E6D3A4"/>
+          <rect x="154" y="90" width="22" height="16" rx="2" fill="#F7F2E7"/>
+          <rect x="188" y="90" width="22" height="16" rx="2" fill="#F7F2E7"/>
+          <rect x="222" y="90" width="22" height="16" rx="2" fill="#F7F2E7"/>
+          <rect x="256" y="90" width="22" height="16" rx="2" fill="#F7F2E7"/>
+          <path d="M248 36v-16" stroke="#5C3A22" stroke-width="3"/>
+          <path d="M248 22l16 8-16 4-16-4z" fill="#C9A24D"/>
+        </svg>
+        <svg class="hero-water" viewBox="0 0 1440 220" preserveAspectRatio="none">
+          <path d="M0 70c120 28 200-24 340-8s220 30 360 6 240-28 380 4 220 20 360 0v148H0z" fill="#071A14" fill-opacity=".55"/>
+          <path d="M0 110c140 22 240-18 380 0s240 24 380-4 250-20 360 6 200 16 320-2v110H0z" fill="#08281E"/>
+          <path d="M40 128c80 10 120-8 180 0" stroke="#E6D3A4" stroke-opacity=".35" stroke-width="2" fill="none"/>
+          <path d="M520 142c90 12 130-10 200 0" stroke="#E6D3A4" stroke-opacity=".28" stroke-width="2" fill="none"/>
+          <path d="M980 136c70 10 120-8 180 2" stroke="#E6D3A4" stroke-opacity=".28" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
       <div class="hero-shade absolute inset-0"></div>
       <div class="relative z-10 mx-auto w-full max-w-6xl px-5 pb-16 pt-28 sm:px-8 sm:pb-20 lg:pb-24">
         <p class="mb-4 text-xs uppercase tracking-[0.35em] text-gold-300">South Indian · Kerala · Chinese</p>
@@ -150,34 +284,64 @@
       </div>
     </section>
 
-    <section class="border-b border-gold-500/20 bg-sand">
+    <section class="leaf-wash relative border-b border-gold-500/20 bg-sand">
+      <div class="kasavu" aria-hidden="true"></div>
+      <div class="kolam" aria-hidden="true"></div>
       <div class="mx-auto grid max-w-6xl gap-px bg-gold-500/20 sm:grid-cols-3">
-        <article class="bg-sand px-6 py-8 sm:px-8">
-          <p class="text-xs uppercase tracking-[0.22em] text-forest-700">South Indian</p>
+        <article class="leaf-wash bg-sand px-6 py-8 sm:px-8">
+          <svg class="h-10 w-10 text-forest-800" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <ellipse cx="24" cy="30" rx="16" ry="6" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M10 30c1-8 6-14 14-14s13 6 14 14" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M16 24c2 3 5 4 8 4s6-1 8-4" stroke="#C9A24D" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M24 16v-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <p class="mt-4 text-xs uppercase tracking-[0.22em] text-forest-700">South Indian</p>
           <h2 class="mt-2 font-display text-3xl text-forest-900">Dosa &amp; more</h2>
           <p class="mt-2 text-sm leading-relaxed text-mute">Plain and masala dosa, rava dosa, uttappam, benne and fusion dosa, with idli, vada, and rice.</p>
         </article>
-        <article class="bg-sand px-6 py-8 sm:px-8">
-          <p class="text-xs uppercase tracking-[0.22em] text-forest-700">Kerala</p>
+        <article class="leaf-wash bg-sand px-6 py-8 sm:px-8">
+          <svg class="h-10 w-14 text-forest-800" viewBox="0 0 64 40" fill="none" aria-hidden="true">
+            <path d="M4 24c10 10 46 12 56-2-8 12-20 16-28 16S10 34 4 24z" fill="#1E6844"/>
+            <path d="M8 22c12-14 36-16 50-4" stroke="#11402F" stroke-width="1.4"/>
+            <ellipse cx="26" cy="20" rx="6" ry="3.2" fill="#C9A24D"/>
+            <circle cx="40" cy="18" r="3.2" fill="#E6D3A4"/>
+            <circle cx="48" cy="22" r="2.6" fill="#F7F2E7"/>
+          </svg>
+          <p class="mt-4 text-xs uppercase tracking-[0.22em] text-forest-700">Kerala</p>
           <h2 class="mt-2 font-display text-3xl text-forest-900">Meals (Thali)</h2>
-          <p class="mt-2 text-sm leading-relaxed text-mute">A full Kerala meal, served the traditional way — the heart of the kitchen.</p>
+          <p class="mt-2 text-sm leading-relaxed text-mute">A full Kerala meal on the banana leaf, served the traditional way — the heart of the kitchen.</p>
         </article>
-        <article class="bg-sand px-6 py-8 sm:px-8">
-          <p class="text-xs uppercase tracking-[0.22em] text-forest-700">Chinese</p>
+        <article class="leaf-wash bg-sand px-6 py-8 sm:px-8">
+          <svg class="h-10 w-10 text-forest-800" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M10 20h22c0 8-4 14-11 14S10 28 10 20z" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M32 18c6 1 8 6 6 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M16 34h16" stroke="#C9A24D" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <p class="mt-4 text-xs uppercase tracking-[0.22em] text-forest-700">Chinese</p>
           <h2 class="mt-2 font-display text-3xl text-forest-900">Soups to noodles</h2>
           <p class="mt-2 text-sm leading-relaxed text-mute">Soups, starters, Chinese classics, and noodles and rice.</p>
         </article>
       </div>
     </section>
 
-    <section id="menu" class="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24">
-      <div class="max-w-2xl">
+    <section id="menu" class="relative mx-auto max-w-6xl overflow-hidden px-5 py-16 sm:px-8 sm:py-20 lg:py-24">
+      <svg class="motif absolute -right-6 top-6 h-52 w-40 sm:h-64 sm:w-48" viewBox="0 0 180 260" fill="currentColor" aria-hidden="true">
+        <path d="M90 248C72 170 48 100 90 12c42 88 18 158 0 236z"/>
+        <path d="M90 230C88 150 86 80 90 24" stroke="#F7F2E7" stroke-width="3" fill="none"/>
+      </svg>
+      <svg class="motif absolute -left-10 bottom-8 h-28 w-56" viewBox="0 0 280 110" fill="currentColor" aria-hidden="true">
+        <path d="M16 62c48 28 150 28 214 0l-12 14C168 92 62 92 28 76z"/>
+        <path d="M70 62V34h120v28"/>
+        <path d="M78 34l52-24 60 24z"/>
+        <rect x="122" y="16" width="16" height="14" rx="1"/>
+      </svg>
+      <div class="relative z-[1] max-w-2xl">
         <p class="text-xs uppercase tracking-[0.28em] text-forest-700">The menu</p>
         <h2 class="mt-2 font-display text-4xl text-forest-900 sm:text-5xl">What we serve</h2>
         <div class="gold-rule mt-5 w-24"></div>
       </div>
 
-      <div class="mt-10 grid gap-6 lg:grid-cols-2">
+      <div class="relative z-[1] mt-10 grid gap-6 lg:grid-cols-2">
         <article class="rounded-3xl bg-white p-6 shadow-card sm:p-8">
           <div class="flex items-start justify-between gap-4">
             <div>
@@ -216,7 +380,7 @@
         </div>
       </div>
 
-      <article class="mt-6 rounded-3xl bg-white p-6 shadow-card sm:p-8">
+      <article class="relative z-[1] mt-6 rounded-3xl bg-white p-6 shadow-card sm:p-8">
         <p class="text-xs uppercase tracking-[0.22em] text-gold-500">Chinese</p>
         <h3 class="mt-1 font-display text-3xl text-forest-900">Chinese items</h3>
         <ol class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -240,8 +404,15 @@
       </article>
     </section>
 
-    <section id="beverages" class="bg-forest-900 text-cream">
-      <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
+    <section id="beverages" class="night-wash relative overflow-hidden bg-forest-900 text-cream">
+      <svg class="motif motif-light absolute -right-8 -top-4 h-48 w-32" viewBox="0 0 160 280" fill="currentColor" aria-hidden="true">
+        <path d="M78 268c6-52 2-104 12-156" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M86 90C54 70 16 80-4 108c30-8 58 0 90 14z"/>
+        <path d="M88 86c30-24 68-16 90 10-30 2-60-2-90-10z"/>
+        <path d="M84 82C70 46 80 16 102 2c-2 30-10 52-12 76z"/>
+        <circle cx="78" cy="102" r="6"/><circle cx="94" cy="106" r="5"/>
+      </svg>
+      <div class="relative z-[1] mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
         <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <p class="text-xs uppercase tracking-[0.28em] text-gold-300">To drink</p>
@@ -261,8 +432,14 @@
       </div>
     </section>
 
-    <section id="visit" class="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24">
-      <div class="grid items-center gap-8 lg:grid-cols-2">
+    <section id="visit" class="relative mx-auto max-w-6xl overflow-hidden px-5 py-16 sm:px-8 sm:py-20 lg:py-24">
+      <svg class="motif absolute -left-16 top-8 h-44 w-32" viewBox="0 0 160 280" fill="currentColor" aria-hidden="true">
+        <path d="M78 40c6 50 2 100 12 150" stroke="currentColor" stroke-width="7" fill="none"/>
+        <path d="M82 78C50 58 14 68-6 96c30-8 56 0 88 12z"/>
+        <path d="M84 74c30-22 66-14 88 8-30 2-58-2-88-10z"/>
+        <path d="M80 70C66 38 76 12 98-2c-2 28-10 48-12 68z"/>
+      </svg>
+      <div class="relative z-[1] grid items-center gap-8 lg:grid-cols-2">
         <div class="overflow-hidden rounded-3xl bg-forest-950">
           <video class="aspect-video w-full object-cover" autoplay muted loop playsinline controls>
             <source src="images/video.mp4" type="video/mp4" />
@@ -284,10 +461,36 @@
           </div>
         </div>
       </div>
+
+      <div id="map" class="relative z-[1] mt-12 scroll-mt-28 overflow-hidden rounded-3xl border border-gold-500/35 bg-white shadow-card">
+        <div class="grid lg:grid-cols-[minmax(260px,360px)_minmax(0,1fr)]">
+          <div class="flex flex-col justify-between gap-6 border-b border-gold-500/25 px-5 py-6 sm:px-7 sm:py-8 lg:border-b-0 lg:border-r">
+            <div>
+              <p class="text-xs uppercase tracking-[0.22em] text-forest-700">Find us</p>
+              <h3 class="mt-1 font-display text-3xl text-forest-900 sm:text-4xl">Keralam Kitchen</h3>
+              <address class="mt-3 text-sm not-italic leading-relaxed text-mute">
+                53/212, VT Rd, opposite Pacific Mall,<br />
+                Ward 27, Mansarovar Sector 5,<br />
+                Mansarovar, Jaipur, Rajasthan 302020
+              </address>
+              <p class="mt-4 text-sm text-forest-800">Open daily · 10:00 AM – 11:00 PM</p>
+            </div>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=26.862854,75.7654386" class="inline-flex w-full items-center justify-center rounded-full bg-forest-900 px-5 py-3 text-sm font-medium text-cream hover:bg-forest-800" target="_blank" rel="noopener noreferrer">Get directions</a>
+          </div>
+          <div class="map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.279677178004!2d75.7654386!3d26.862854000000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db5828d8d7039%3A0x122a04537e24b1e!2sKeralam%20Kitchen!5e0!3m2!1sen!2sin!4v1798093417288!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Map of Keralam Kitchen, Mansarovar, Jaipur"></iframe>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="contact" class="bg-sand">
-      <div class="mx-auto grid max-w-6xl gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+    <section id="contact" class="leaf-wash relative overflow-hidden bg-sand">
+      <svg class="motif absolute -right-8 bottom-0 h-36 w-64" viewBox="0 0 280 110" fill="currentColor" aria-hidden="true">
+        <path d="M16 62c48 28 150 28 214 0l-12 14C168 92 62 92 28 76z"/>
+        <path d="M70 62V34h120v28"/>
+        <path d="M78 34l52-24 60 24z"/>
+      </svg>
+      <div class="relative z-[1] mx-auto grid max-w-6xl gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
         <div>
           <p class="text-xs uppercase tracking-[0.28em] text-forest-700">Contact</p>
           <h2 class="mt-2 font-display text-4xl text-forest-900 sm:text-5xl">Rahul Nair</h2>
@@ -313,20 +516,56 @@
     </section>
   </main>
 
-  <footer class="bg-forest-950 text-cream">
-    <div class="mx-auto flex max-w-6xl flex-col items-center gap-6 px-5 py-10 text-center sm:px-8 md:flex-row md:justify-between md:text-left">
-      <div class="flex items-center gap-3">
-        <img src="images/logo.jpeg" alt="" class="h-12 w-12 rounded-full object-cover ring-1 ring-gold-500" />
-        <div>
-          <p class="font-display text-2xl">Keralam Kitchen</p>
-          <p class="text-xs uppercase tracking-[0.22em] text-gold-300">10 AM – 11 PM</p>
+  <footer class="night-wash relative z-[1] bg-forest-950 text-cream">
+    <div class="kasavu" aria-hidden="true"></div>
+    <div class="mx-auto max-w-6xl px-5 pb-24 pt-12 sm:px-8 lg:pb-12 lg:pt-14">
+      <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+        <div class="sm:col-span-2 lg:col-span-4">
+          <a href="#top" class="inline-flex items-center gap-3">
+            <img src="images/logo.jpeg" alt="" class="h-14 w-14 rounded-full object-cover ring-2 ring-gold-500" />
+            <span>
+              <span class="block font-display text-3xl leading-none">Keralam Kitchen</span>
+              <span class="mt-1 block text-[11px] uppercase tracking-[0.28em] text-gold-300">South Indian · Kerala</span>
+            </span>
+          </a>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed text-cream/70">Dosa, Kerala meals, and Chinese favourites, served all day in Mansarovar, Jaipur.</p>
+        </div>
+        <div class="lg:col-span-3">
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-300">Visit</p>
+          <address class="mt-3 text-sm not-italic leading-relaxed text-cream/80">
+            53/212, VT Rd, opposite Pacific Mall,<br />
+            Mansarovar Sector 5, Jaipur,<br />
+            Rajasthan 302020
+          </address>
+          <a class="mt-3 inline-block text-sm text-gold-300 hover:text-gold-100" href="#map">View map</a>
+        </div>
+        <div class="lg:col-span-2">
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-300">Hours</p>
+          <p class="mt-3 text-sm text-cream/80">Open daily</p>
+          <p class="mt-2 font-display text-2xl leading-snug text-cream">10:00 AM – 11:00 PM</p>
+        </div>
+        <div class="lg:col-span-3">
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-300">Contact</p>
+          <p class="mt-3 text-sm text-cream/80">Rahul Nair</p>
+          <a class="mt-2 block font-display text-2xl text-cream hover:text-gold-300" href="tel:+919376251120">93762 51120</a>
+          <a class="mt-1 block font-display text-2xl text-cream hover:text-gold-300" href="tel:+917014999577">70149 99577</a>
         </div>
       </div>
-      <p class="text-sm text-cream/70">Rahul Nair · <a class="hover:text-gold-300" href="tel:+919376251120">93762 51120</a> · <a class="hover:text-gold-300" href="tel:+917014999577">70149 99577</a></p>
+      <div class="gold-rule mt-10"></div>
+      <div class="mt-6 flex flex-col gap-4 text-sm text-cream/60 sm:flex-row sm:items-center sm:justify-between">
+        <nav class="flex flex-wrap gap-x-5 gap-y-2" aria-label="Footer">
+          <a class="hover:text-gold-300" href="#menu">Menu</a>
+          <a class="hover:text-gold-300" href="#beverages">Beverages</a>
+          <a class="hover:text-gold-300" href="#visit">Hours</a>
+          <a class="hover:text-gold-300" href="#map">Map</a>
+          <a class="hover:text-gold-300" href="#contact">Contact</a>
+        </nav>
+        <p>© 2026 Keralam Kitchen · Mansarovar, Jaipur</p>
+      </div>
     </div>
   </footer>
 
-  <a href="tel:+919376251120" class="fixed bottom-4 right-4 z-40 rounded-full bg-gold-500 px-5 py-3 text-sm font-medium text-forest-950 shadow-lg hover:bg-gold-300 md:hidden">Call</a>
+  <a href="tel:+919376251120" class="fixed bottom-4 right-4 z-40 rounded-full bg-gold-500 px-5 py-3 text-sm font-medium text-forest-950 shadow-lg hover:bg-gold-300 lg:hidden">Call</a>
 
   <script>
     const toggle = document.getElementById("menu-toggle");
